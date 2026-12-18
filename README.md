@@ -290,6 +290,7 @@ Processing Unit (GPU).
 * [leaflet-webgl-markers](https://github.com/tang-tc/leaflet-webgl-markers) - Leaflet plugin for rendering millions of point markers on a single WebGL canvas, with FBO picking and zero redraw while dragging.
 * [TradeCanvas](https://github.com/bonguynvan/tradecanvas) - Financial charting library that draws candles, indicators and depth heatmaps with WebGL 2, falling back to Canvas 2D.
 * [xeokit](https://xeokit.io/) - Web Graphics SDK for AEC/BIM applications with 3D-tiles, real-world coordinates and double precision.
+* [Solar System to Scale](https://nene.im/solar-system-to-scale) - Interactive WebGL 3D planetary scale simulator using a basketball-sized Sun to explore true orbital distances.
 
 ### Computer Vision (GPGPU)
 * [GammaCV](https://gammacv.com) - WebGL accelerated Computer Vision library for browser.
